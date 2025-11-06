@@ -1,1 +1,0 @@
-# ar-projectbg1ocr
